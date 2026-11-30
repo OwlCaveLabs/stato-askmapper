@@ -1,5 +1,5 @@
 AskMapper, stato dei lavori. Aggiornato 30 novembre 2026. App di prova: 1.2.34 (canali di prova interni: Google Play e App Store).
-36 voci in tutto: Fatto 20 · In lavorazione 1 · In coda 15.
+36 voci in tutto: Fatto 20 · In lavorazione 2 · In coda 14.
 
 VERSIONI DI PROVA
 Le versioni dell'app che si possono installare oggi, su Android e su iPhone. "Prova interna" è la versione più recente, riservata ai tester invitati. "Beta" si installa da chiunque abbia il link: tocca la pillola "Beta". Su iPhone la Beta è disponibile appena Apple finisce di esaminarla. "Sullo store" è la versione che scarica chiunque.
@@ -15,7 +15,7 @@ I blocchi del piano del mese 2, nell'ordine in cui li sto facendo, e in fondo le
 [x] C2. Risposte tracciate e disaccordi - 5 di 5 fatte - voce 31, voce 8, voce 9, voce 33, voce 34
 [~] Pagina gestori e questionario - 5 di 6 fatte - voce 11, voce 12, voce 13, voce 14, voce 30, voce 36
 [~] D. Lotto AccessiBO - 0 di 1 fatte - voce 15
-[ ] Foto da ogni sezione, anticipate dal mese 3 - 0 di 2 fatte - voce 29, voce 35
+[~] Foto da ogni sezione, anticipate dal mese 3 - 0 di 2 fatte - voce 29, voce 35
 [ ] E. Strumenti per il giro sul campo - 0 di 1 fatte - voce 16
 [ ] F. Vista a lista e lettori vocali - 0 di 2 fatte - voce 17, voce 18
 [ ] Mese 3, bozza da rivedere - 0 di 9 fatte - voce 19, voce 20, voce 21, voce 22, voce 23, voce 24, voce 25, voce 27, voce 32
@@ -104,10 +104,10 @@ CHI STA MAPPANDO
 34. Esperienze dirette più facili da leggere [Fatto] issue #230. Dalla versione 1.2.34, il tuo suggerimento del 1 novembre. Ogni esperienza diretta è una riga breve che comincia dall'esito, "Ingresso riuscito", "Ingresso non riuscito" o "Senza ausili", poi l'ausilio e la sua larghezza, se ci sono; sotto, chi l'ha scritta e il mese. Nel Bagno l'esito è "Bagno usato comodamente", "Bagno usato con difficoltà" o "Bagno non usato". Accanto all'esito c'è un segno: verde se è riuscito, ambra se con difficoltà, rosso se non è riuscito. Ogni segno ha anche una forma sua, così si riconosce senza distinguere i colori, e il lettore vocale legge l'esito. Se ne vedono cinque per sezione, le altre con "Mostra tutte". Le esperienze scritte fino al 1 novembre restano con la domanda e la risposta.
 
 FOTO
-(Fatto 2 · In coda 2)
+(Fatto 2 · In lavorazione 1 · In coda 1)
 10. Foto sulla scheda del luogo [Fatto] issue #188. Dalla versione 1.2.26, dalla scheda di un luogo si aggiungono foto scattate sul posto o scelte dal telefono, fino a 20 per luogo, ridotte di peso prima dell'invio. Compaiono in una striscia che si apre a tutto schermo, con descrizione, chi le ha scattate e la data; chi le ha caricate può rimuovere le proprie. La descrizione di ogni foto viene proposta in automatico e chi carica la conferma o la corregge: serve a chi usa un lettore vocale. Due cose da sapere: un piccolo costo di archiviazione che cresce con le foto, e una riga nell'informativa per le persone riprese, con l'indirizzo a cui chiedere la rimozione di una foto.
 26. Foto anche durante la mappatura [Fatto] issue #189. Dalla versione 1.2.27, dentro la scheda c'è un passo "Foto", facoltativo, subito prima di "Come ci si arriva": sul campo si fotografa mentre si risponde, senza tornare alla scheda del luogo. Le foto si salvano subito sul luogo, anche se poi non invii le risposte; se aggiungi solo foto, "Invia" chiude la scheda senza cambiare le risposte. Le foto portano la scelta fatta all'inizio, utente o gestore, che dopo la prima foto non si cambia più.
-29. Foto da ogni sezione della scheda [In coda] issue #209. Richiesta del 12 ottobre, anticipata dal mese 3 dopo il tuo giro a Pesaro: è il prossimo lavoro. Dentro ogni sezione della scheda (ingresso, dentro il locale, bagno, spazio esterno) c'è il pulsante per fotografare, così scatti quando hai davanti la porta o il bagno, e la foto sa a quale sezione appartiene: sulla scheda del luogo compare accanto alle risposte di quella sezione. Prende il posto delle foto legate alla singola domanda della voce 21.
+29. Foto da ogni sezione della scheda [In lavorazione] issue #209. Richiesta del 12 ottobre, anticipata dal mese 3 dopo il tuo giro a Pesaro: è in costruzione. Dentro ogni sezione della scheda (ingresso, dentro il locale, bagno, spazio esterno) c'è il pulsante per fotografare, così scatti quando hai davanti la porta o il bagno, e la foto sa a quale sezione appartiene: sulla scheda del luogo compare accanto alle risposte di quella sezione. Prende il posto delle foto legate alla singola domanda della voce 21.
 35. Le foto della tua pagina gestori nell'app [In coda] issue #240. Richiesta del 29 novembre, subito dopo la voce 29. Le foto che il gestore carica sulla tua pagina, sezione per sezione, entrano nell'app da sole insieme alla scheda e compaiono nella sezione giusta. Fino ad allora restano sulla pagina, senza inserimenti a mano.
 
 PROVE A PESARO
