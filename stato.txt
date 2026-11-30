@@ -1,5 +1,5 @@
-AskMapper, stato dei lavori. Aggiornato 3 novembre 2026. App di prova: 1.2.34 (canali di prova interni: Google Play e App Store).
-34 voci in tutto: Fatto 20 · In lavorazione 1 · In coda 13.
+AskMapper, stato dei lavori. Aggiornato 30 novembre 2026. App di prova: 1.2.34 (canali di prova interni: Google Play e App Store).
+36 voci in tutto: Fatto 20 · In lavorazione 1 · In coda 15.
 
 VERSIONI DI PROVA
 Le versioni dell'app che si possono installare oggi, su Android e su iPhone. "Prova interna" è la versione più recente, riservata ai tester invitati. "Beta" si installa da chiunque abbia il link: tocca la pillola "Beta". Su iPhone la Beta è disponibile appena Apple finisce di esaminarla. "Sullo store" è la versione che scarica chiunque.
@@ -13,13 +13,17 @@ I blocchi del piano del mese 2, nell'ordine in cui li sto facendo, e in fondo le
 [x] B. Foto sulla scheda del luogo - 2 di 2 fatte - voce 10, voce 26
 [x] Prove a Pesaro - 1 di 1 fatte - voce 28
 [x] C2. Risposte tracciate e disaccordi - 5 di 5 fatte - voce 31, voce 8, voce 9, voce 33, voce 34
-[x] Pagina gestori e questionario - 5 di 5 fatte - voce 11, voce 12, voce 13, voce 14, voce 30
+[~] Pagina gestori e questionario - 5 di 6 fatte - voce 11, voce 12, voce 13, voce 14, voce 30, voce 36
 [~] D. Lotto AccessiBO - 0 di 1 fatte - voce 15
+[ ] Foto da ogni sezione, anticipate dal mese 3 - 0 di 2 fatte - voce 29, voce 35
 [ ] E. Strumenti per il giro sul campo - 0 di 1 fatte - voce 16
 [ ] F. Vista a lista e lettori vocali - 0 di 2 fatte - voce 17, voce 18
-[ ] Mese 3, bozza da rivedere - 0 di 10 fatte - voce 19, voce 20, voce 21, voce 22, voce 23, voce 24, voce 25, voce 27, voce 29, voce 32
+[ ] Mese 3, bozza da rivedere - 0 di 9 fatte - voce 19, voce 20, voce 21, voce 22, voce 23, voce 24, voce 25, voce 27, voce 32
 
 NOVITÀ, DALLA PIÙ RECENTE
+30 novembre
+- Dopo il tuo giro a Pesaro anticipo le foto da ogni sezione della scheda (voce 29): è il prossimo lavoro. Subito dopo, le foto che i gestori caricano sulla tua pagina entrano nell'app da sole, nella sezione giusta (voce 35). Ho segnato anche la tua richiesta sulla domanda dell'assistenza all'ingresso (voce 36). (voce 29, voce 35, voce 36)
+
 3 novembre
 - Da oggi l'app legge le schede dalla pagina gestori definitiva, askmapper.com/gestori, e non più da quella di staging (voce 11). (voce 11)
 
@@ -100,22 +104,25 @@ CHI STA MAPPANDO
 34. Esperienze dirette più facili da leggere [Fatto] issue #230. Dalla versione 1.2.34, il tuo suggerimento del 1 novembre. Ogni esperienza diretta è una riga breve che comincia dall'esito, "Ingresso riuscito", "Ingresso non riuscito" o "Senza ausili", poi l'ausilio e la sua larghezza, se ci sono; sotto, chi l'ha scritta e il mese. Nel Bagno l'esito è "Bagno usato comodamente", "Bagno usato con difficoltà" o "Bagno non usato". Accanto all'esito c'è un segno: verde se è riuscito, ambra se con difficoltà, rosso se non è riuscito. Ogni segno ha anche una forma sua, così si riconosce senza distinguere i colori, e il lettore vocale legge l'esito. Se ne vedono cinque per sezione, le altre con "Mostra tutte". Le esperienze scritte fino al 1 novembre restano con la domanda e la risposta.
 
 FOTO
-(Fatto 2)
+(Fatto 2 · In coda 2)
 10. Foto sulla scheda del luogo [Fatto] issue #188. Dalla versione 1.2.26, dalla scheda di un luogo si aggiungono foto scattate sul posto o scelte dal telefono, fino a 20 per luogo, ridotte di peso prima dell'invio. Compaiono in una striscia che si apre a tutto schermo, con descrizione, chi le ha scattate e la data; chi le ha caricate può rimuovere le proprie. La descrizione di ogni foto viene proposta in automatico e chi carica la conferma o la corregge: serve a chi usa un lettore vocale. Due cose da sapere: un piccolo costo di archiviazione che cresce con le foto, e una riga nell'informativa per le persone riprese, con l'indirizzo a cui chiedere la rimozione di una foto.
 26. Foto anche durante la mappatura [Fatto] issue #189. Dalla versione 1.2.27, dentro la scheda c'è un passo "Foto", facoltativo, subito prima di "Come ci si arriva": sul campo si fotografa mentre si risponde, senza tornare alla scheda del luogo. Le foto si salvano subito sul luogo, anche se poi non invii le risposte; se aggiungi solo foto, "Invia" chiude la scheda senza cambiare le risposte. Le foto portano la scelta fatta all'inizio, utente o gestore, che dopo la prima foto non si cambia più.
+29. Foto da ogni sezione della scheda [In coda] issue #209. Richiesta del 12 ottobre, anticipata dal mese 3 dopo il tuo giro a Pesaro: è il prossimo lavoro. Dentro ogni sezione della scheda (ingresso, dentro il locale, bagno, spazio esterno) c'è il pulsante per fotografare, così scatti quando hai davanti la porta o il bagno, e la foto sa a quale sezione appartiene: sulla scheda del luogo compare accanto alle risposte di quella sezione. Prende il posto delle foto legate alla singola domanda della voce 21.
+35. Le foto della tua pagina gestori nell'app [In coda] issue #240. Richiesta del 29 novembre, subito dopo la voce 29. Le foto che il gestore carica sulla tua pagina, sezione per sezione, entrano nell'app da sole insieme alla scheda e compaiono nella sezione giusta. Fino ad allora restano sulla pagina, senza inserimenti a mano.
 
 PROVE A PESARO
 (Fatto 1)
 28. I luoghi di Pesaro sulla mappa, per le prove [Fatto] issue #207. Richiesta del 10 ottobre. I luoghi di tutto il comune di Pesaro sono sulla mappa come pin grigi da mappare, così puoi provare l'app sul campo prima di andare a Bologna. Vengono da OpenStreetMap: un locale che lì non è segnato non compare.
 
 PAGINA GESTORI E QUESTIONARIO
-(Fatto 6)
+(Fatto 6 · In coda 1)
 11. Le schede della tua pagina gestori entrano nell'app [Fatto] issue #167. Dal 2 novembre, senza aggiornare l'app: l'app legge la tua pagina ogni quarto d'ora, e una scheda compilata da un gestore compare entro quel tempo. Le schede di prova restano fuori. Le schede compilate dai gestori sulla tua pagina compaiono nell'app come mappature del gestore. Come hai chiesto il 20 ottobre, una scheda ricompilata aggiorna le risposte del gestore: non tocca quelle degli utenti, non apre disaccordi con la versione di prima, e la versione vecchia resta salvata per poterla ripristinare. Come hai approvato il 24 ottobre, una domanda lasciata vuota o con "non lo so" non cancella la risposta di prima, e una scheda della pagina sostituisce solo le schede arrivate dalla pagina, non le risposte che il gestore dà dall'app.
 12. Indirizzo confermato dal gestore [Fatto] issue #168. Dal 2 novembre. Quando il gestore conferma o aggiunge l'indirizzo sulla tua pagina, il luogo nell'app si aggiorna. Il solo indirizzo probabile non cambia mai il luogo.
 13. Porta per carrozzina: niente soglia degli 80 cm [Fatto] issue #169. Deciso da te il 12 settembre: la tua pagina manda solo la larghezza della porta in centimetri, e il sì o no lo dà chi c'è stato.
 14. Scheda versione 2: le nuove domande [Fatto] issue #165. Dalla versione 1.2.28. Nella sezione Ingresso ci sono il numero di gradini (solo con "Più gradini o scale"), la larghezza della porta e, al posto della domanda sulla porta, "Sei riuscito a entrare con il tuo ausilio?", con "Che ausilio?" e la larghezza dell'ausilio per chi risponde. La sezione nuova "Dentro il locale" chiede del percorso interno e dello spazio sotto il tavolo. I quattro campi della tua pagina hanno ora la loro domanda nella scheda.
 30. Scheda versione 3: "Non utilizzo ausili", porta girevole e tastiera [Fatto] issue #215, #214. Dalla versione 1.2.29. "Sei riuscito a entrare con il tuo ausilio?" ha una terza risposta, "Non utilizzo ausili", con cui "Che ausilio?" e la larghezza dell'ausilio non compaiono. "La porta d'ingresso è" ha la quarta risposta "Girevole" (valore girevole in porta_apertura). Quando scrivi un numero o una nota, al posto di Indietro e Avanti compare "Fine", che chiude la tastiera; si chiude anche toccando fuori dal campo.
 31. Scheda versione 4: il bagno [Fatto] issue #218. Dalla versione 1.2.30. Come hai proposto il 16 ottobre, "Il bagno è utilizzabile in carrozzina?" diventa una testimonianza di chi c'è stato, "Sei riuscito a usare il bagno con il tuo ausilio?", che vede solo chi è entrato con il suo ausilio. "Hai potuto vedere il bagno?" diventa "C'è un bagno per i clienti?" ed entrano le domande se il bagno è attrezzato, se è sullo stesso piano dell'ingresso e quanto è larga la porta. Lo spazio esterno si descrive come in piano o con gradini. La tua pagina passa a bologna_accessibilita_v4 con i campi che ti ho mandato il 17 ottobre. È il primo passo delle risposte tracciate (voce 8).
+36. Niente domanda sull'assistenza quando non serve [In coda] issue #241. Richiesta del 29 novembre, non urgente. Quando l'ingresso è in piano e la porta è automatica, la domanda "Si può chiedere assistenza per entrare?" non compare. Riguarda anche la tua pagina, che usa gli stessi campi.
 
 LOTTO ACCESSIBO
 (In lavorazione 1)
@@ -131,7 +138,7 @@ VISTA A LISTA E LETTORI VOCALI
 18. Collaudo con TalkBack e VoiceOver [In coda] issue #176. Prova con i lettori vocali di Android e iPhone su tutte le schermate, comprese quelle nuove del mese 2.
 
 MESE 3, BOZZA
-(In coda 10)
+(In coda 9)
 19. Ambassador: verifica delle schede e pin verde [In coda] Ruolo e badge sul profilo, verifica delle schede con passaggio a verde, inviti con catena di fiducia, nuove regole punti. Per collaudarlo con persone vere servono i nomi dei 5 ambassador iniziali di Bologna.
 20. Coda dei disaccordi [In coda] L'elenco dei disaccordi aperti che l'ambassador scorre e chiude scegliendo il valore giusto. Si appoggia sulle risposte tracciate (voce 8).
 21. Foto, seconda parte [In coda] issue #190. Un tasto per segnalare una foto e la moderazione delle foto. L'import delle 705 foto storiche di AccessiBO entra qui se l'accesso al Drive non arriva in tempo per il mese 2. Le foto legate alla singola domanda sono uscite da qui: le sostituisce la voce 29.
@@ -140,7 +147,6 @@ MESE 3, BOZZA
 24. Chatbot e passaggio della domanda all'ambassador [In coda] Un assistente che risponde leggendo le schede dei luoghi, e la domanda passa all'ambassador se dopo 60 minuti nessuno ha risposto. È la prima candidata a uscire dal mese 3 se il lavoro non ci sta.
 25. Rifinitura verso il lancio [In coda] Accoglienza dei nuovi utenti, numeri di base sulla mappatura, limiti configurabili, verifica finale di accessibilità e correzioni.
 27. Foto nelle risposte alle domande [In coda] issue #206. Nelle domande e risposte, chi risponde a una domanda può allegare una o più foto, che si vedono nella risposta e si aprono a tutto schermo. Richiesta del 9 ottobre, da rivedere insieme alle altre voci del mese 3.
-29. Foto da ogni sezione della scheda [In coda] issue #209. Richiesta del 12 ottobre. Dentro ogni sezione della scheda (ingresso, spazio esterno, bagno) c'è il pulsante per fotografare, e la foto sa a quale sezione appartiene: sulla scheda del luogo compare accanto alle risposte di quella sezione. Prende il posto delle foto legate alla singola domanda della voce 21. Da rivedere insieme alle altre voci del mese 3.
 32. Presentazione della scheda del luogo [In coda] issue #225. Ora che sulla scheda del luogo si aggiungono tante scritte, va rivisto come mostra le informazioni a chi la legge; le funzioni restano quelle di oggi. Da rivedere insieme alle altre voci del mese 3.
 
 COME SEGNALARE
